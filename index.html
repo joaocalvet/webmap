@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pontos Turísticos de Brasília</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <a href="#" class="nav-link active">Projeto Webmap - DF</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="content-container">
+            <h1 class="title">Pontos Turísticos do Distrito Federal</h1>
+            <p class="description">
+                Neste mapa, você pode explorar os principais pontos turísticos do Distrito Federal. 
+                Clique nos marcadores para ver informações detalhadas do local.
+            </p>
+            
+            <!-- Map Container -->
+            <div class="map-container">
+                <div id="map"></div>
+                
+                <!-- Map Controls - Left Side -->
+                <div class="map-controls-left">
+                    <div class="control-group">
+                        <button class="control-btn" id="zoomIn" title="Zoom In">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <button class="control-btn" id="zoomOut" title="Zoom Out">
+                            <i class="fas fa-minus"></i>
+                        </button>
+                        <button class="control-btn" id="fullscreen" title="Fullscreen">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Map Controls - Top Right -->
+                <div class="map-controls-top-right">
+                    <div class="search-container">
+                        <div class="search-box">
+                            <i class="fas fa-search search-icon"></i>
+                            <input type="text" id="searchInput" placeholder="Pesquisar..." />
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Map Controls - Bottom Right -->
+                <div class="map-controls-bottom-right">
+                    <div class="layer-controls">
+                        <button class="layer-btn" id="satelliteLayer" title="Satélite">
+                            <i class="fas fa-satellite"></i>
+                        </button>
+                        <button class="layer-btn" id="streetLayer" title="Ruas">
+                            <i class="fas fa-road"></i>
+                        </button>
+                        <button class="layer-btn" id="darkLayer" title="Escuro">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; Projetos de Mapas 2025 - João Calvet</p>
+    </footer>
+
+    <!-- Modal for Point Details -->
+    <div id="pointModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html> 
